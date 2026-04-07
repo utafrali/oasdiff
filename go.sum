@@ -41,6 +41,8 @@ github.com/mohae/deepcopy v0.0.0-20170929034955-c48cc78d4826 h1:RWengNIwukTxcDr9
 github.com/mohae/deepcopy v0.0.0-20170929034955-c48cc78d4826/go.mod h1:TaXosZuwdSHYgviHp1DAtfrULt5eUgsSMsZf+YrPgl8=
 github.com/oasdiff/kin-openapi v0.137.0-openapi31.beta.5 h1:Myg0GYQWBmPZ5Ej1zTS4d/im6HBjEC6PhzKnH9yae2s=
 github.com/oasdiff/kin-openapi v0.137.0-openapi31.beta.5/go.mod h1:13pLKU3md4XrJs8pRvoXpRxvzxDt7mkKMX42RoREMO0=
+github.com/oasdiff/kin-openapi v0.137.0-openapi31.beta.8 h1:zTzimIi/zAJc7XmrXbSBYVy0bPcrJdPq8RcAxsBZ+RE=
+github.com/oasdiff/kin-openapi v0.137.0-openapi31.beta.8/go.mod h1:13pLKU3md4XrJs8pRvoXpRxvzxDt7mkKMX42RoREMO0=
 github.com/oasdiff/yaml v0.0.9 h1:zQOvd2UKoozsSsAknnWoDJlSK4lC0mpmjfDsfqNwX48=
 github.com/oasdiff/yaml v0.0.9/go.mod h1:8lvhgJG4xiKPj3HN5lDow4jZHPlx1i7dIwzkdAo6oAM=
 github.com/oasdiff/yaml3 v0.0.9 h1:rWPrKccrdUm8J0F3sGuU+fuh9+1K/RdJlWF7O/9yw2g=
